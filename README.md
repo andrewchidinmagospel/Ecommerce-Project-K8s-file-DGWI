@@ -1,6 +1,6 @@
 # Astronomy Shop on EKS
 
-Kubernetes manifests for running the ecommerce-final-project microservices on the
+My Kubernetes manifests for Operating the ecommerce-final-project microservices on the
 Final-Project EKS cluster (`aws-network-and-eks-deployment`), deployed by
 Argo CD with Kustomize.
 
